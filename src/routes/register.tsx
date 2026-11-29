@@ -21,9 +21,9 @@ function Register() {
   function submit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
     const f = new FormData(e.currentTarget);
-    if (!f.get("phone") && !f.get("email")) return toast.error("Please give a phone number or an email.");
-    if (f.get("password") !== f.get("confirm")) return toast.error("The two passwords do not match.");
-    if (!agree) return toast.error("Please accept the privacy and safety terms.");
+    if (!f.get("phone") && !f.get("email")) { toast.error("Please give a phone number or an email."); return; }
+    if (f.get("password") !== f.get("confirm")) { toast.error("The two passwords do not match."); return; }
+    if (!agree) { toast.error("Please accept the privacy and safety terms."); return; }
     toast.success("Your account details are ready. Sign-in will be switched on soon.");
     e.currentTarget.reset();
   }
