@@ -33,6 +33,8 @@
   --color-sdg-foreground: var(--sdg-foreground);
   --color-wine: var(--wine);
   --color-wine-foreground: var(--wine-foreground);
+  --color-ember: var(--ember);
+  --color-ember-foreground: var(--ember-foreground);
   --color-border: var(--border);
   --color-input: var(--input);
   --color-ring: var(--ring);
@@ -72,6 +74,8 @@
   --sdg-foreground: oklch(0.99 0 0);
   --wine: oklch(0.42 0.16 340);
   --wine-foreground: oklch(0.98 0.01 80);
+  --ember: oklch(0.62 0.21 25);
+  --ember-foreground: oklch(0.99 0.01 80);
   --destructive: oklch(0.577 0.245 27.325);
   --destructive-foreground: oklch(0.98 0 0);
   --border: oklch(0.88 0.025 80);

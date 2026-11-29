@@ -102,7 +102,7 @@ function Home() {
       </section>
 
       <section className="container-site">
-        <div className="flex flex-col items-start gap-6 rounded-3xl bg-accent p-10 text-accent-foreground md:flex-row md:items-center md:justify-between md:p-14">
+        <div className="flex flex-col items-start gap-6 rounded-3xl bg-accent p-10 text-accent-foreground transition-colors duration-300 hover:bg-ember hover:text-ember-foreground md:flex-row md:items-center md:justify-between md:p-14">
           <div className="flex gap-4">
             <HeartHandshake className="size-10 shrink-0" />
             <div>
