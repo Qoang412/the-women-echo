@@ -56,7 +56,7 @@ function Register() {
             <Checkbox id="agree" checked={agree} onCheckedChange={(v) => setAgree(v === true)} />
             <label htmlFor="agree" className="text-sm">I agree to the privacy and safety terms. My information will only be shared with the protection partners handling my case.</label>
           </div>
-          <div className="md:col-span-2"><Button type="submit" variant="echo" size="xl" className="w-full">Create my account</Button></div>
+          <div className="md:col-span-2"><Button type="submit" variant="echo" size="xl" className="w-full active:bg-ember active:text-ember-foreground">Create my account</Button></div>
         </form>
       </section>
     </>

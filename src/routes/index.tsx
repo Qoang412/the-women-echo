@@ -110,7 +110,7 @@ function Home() {
               <p className="mt-2 opacity-90">Create a free account to follow your reports and get updates from case officers.</p>
             </div>
           </div>
-          <Button asChild size="xl" variant="secondary" className="rounded-full"><Link to="/register">Create my account</Link></Button>
+          <Button asChild size="xl" variant="secondary" className="rounded-full active:bg-ember-deep active:text-ember-foreground"><Link to="/register">Create my account</Link></Button>
         </div>
       </section>
     </>
