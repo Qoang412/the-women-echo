@@ -52,12 +52,13 @@ function Home() {
         </div>
       </section>
 
-      <section className="container-site py-24">
+      <section className="bg-wine text-wine-foreground">
+        <div className="container-site py-24">
         <p className="eyebrow">How it works</p>
         <h2 className="mt-3 max-w-2xl text-4xl font-semibold">From silence to action in three steps</h2>
         <div className="mt-12 grid gap-6 md:grid-cols-3">
           {STEPS.map((s, i) => (
-            <div key={s.t} className="rounded-2xl border bg-card p-8">
+            <div key={s.t} className="rounded-2xl border bg-card p-8 text-card-foreground">
               <div className="flex items-center justify-between">
                 <s.icon className="size-8 text-accent" />
                 <span className="font-display text-5xl text-muted">{i + 1}</span>
@@ -66,6 +67,7 @@ function Home() {
               <p className="mt-2 text-muted-foreground">{s.d}</p>
             </div>
           ))}
+        </div>
         </div>
       </section>
 
